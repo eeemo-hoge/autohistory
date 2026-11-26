@@ -1,10 +1,8 @@
 # autohistory
 
-> こぼれていく日々に、書き留めるための小さな場所を。
 
-autohistory は、日々の記録を置くための空のテキストファイルを、年・月・日ごとに用意する Bash スクリプトです。記録の中身を書くのではなく、書き始めるための場所をそっと整えます。
+autohistory は、日々の記録を置くための空のテキストファイルを、年・月・日ごとに用意する Bash スクリプトです。記録の中身を書くのではなく、書き始めるための場所を整えます。
 
-![薄明の空に浮かぶ月を描いたイラスト](assets/quiet-morning.svg)
 
 ## 使い方
 
@@ -40,20 +38,14 @@ factyear/2025/1/1.txt
 
 このスクリプトはファイルやフォルダを作成するだけです。記録の内容を読み取ったり、書き込んだりはしません。
 
----
-
-*いつかの自分へ。*
 
 [ライセンス](liscence)
 
 
 # autohistory
 
-> A little space to jot things down as the days slip by.
-
 autohistory is a Bash script that creates blank text files for your daily entries, organised by year, month and day. Rather than dictating what you should write, it gently prepares a space for you to begin.
 
-![Illustration of the moon floating in the twilight sky](assets/quiet-morning.svg)
 
 ## How to use
 
@@ -61,13 +53,12 @@ Run the script in the location where you wish to keep your records.
 
 ```bash
 bash /path/to/autohistory.sh
-```
 
 If the repository is open, you can run it as follows:
 
 ```bash
 bash autohistory.sh
-```
+
 
 ## What is created
 
