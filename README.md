@@ -84,6 +84,4 @@ This script merely creates files and folders. It does not read from or write to 
 
 *To my future self.*
 
-[Licence](licence)
-
 license is "[LICENSE](LICENSE)"
