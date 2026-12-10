@@ -81,6 +81,8 @@ It also takes into account the number of days in each month and the number of da
 This script merely creates files and folders. It does not read from or write to the contents of any records.
 
 ---
+## [-- Mention -- !]
+If you are smart, you can write simple file multiplication malware. But, I am not response about that. 
 
 *To my future self.*
 
